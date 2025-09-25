@@ -1,0 +1,405 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Contenedor principal */
+.container {
+    width: 80%;
+    margin: auto;
+}
+
+/* Contenedor del encabezado */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 150px; /* Ajusta según la imagen */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* Imagen de fondo */
+.hero-bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+/* Barra de navegación */
+.nav-container {
+    display: flex;
+    justify-content: space-between; /* Alinea elementos a los extremos */
+    align-items: center;
+    width: 90%;
+    max-width: 1200px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo img {
+    height: 30px;
+    margin-right: 10px;
+}
+
+/* Menú de navegación */
+.nav-container nav ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-container nav ul li {
+    margin-left: 20px;
+}
+
+.nav-container nav ul li a {
+    text-decoration: none;
+    background-color: black; /* Fondo negro */
+    color: white; /* Letras blancas */
+    font-weight: bold;
+    font-size: 16px;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.nav-container nav ul li a:hover {
+    opacity: 0.7;
+}
+
+.titulo-seccion {
+    text-align: center;
+    font-size: 28px;
+    margin: 5 0;
+}
+
+.productos-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.producto {
+    background: rgb(122, 39, 39);
+    padding: 0px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 40%;
+    margin-bottom: 50px;
+}
+
+.producto img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.producto h3 {
+    color: #fffefe;
+}
+
+.producto p {
+    color: #ffffff;
+}
+
+.producto button {
+    background: black;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+
+.nosotros .contenido {
+    display: flex;
+    background: #333;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    align-items: center;
+}
+
+.nosotros img {
+    width: 50%;
+    border-radius: 10px;
+}
+
+.nosotros .info {
+    padding: 20px;
+    text-align: center;
+}
+
+.nosotros .info button {
+    background: red;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+/* Sección de contacto */
+.contacto {
+    background: #1d1d1d; /* Color oscuro */
+    color: white;
+    padding: 40px;
+    text-align: center;
+    border-radius: 10px;
+    width: 60%; /* Ajuste de ancho */
+    margin: 40px auto;
+}
+
+/* Título CONTACTANOS */
+.contacto h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Estilos para el formulario */
+.contacto form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Labels */
+.contacto label {
+    width: 100%;
+    text-align: left;
+    font-weight: bold;
+    font-size: 18px; /* Tamaño mayor */
+    margin-top: 15px;
+}
+
+/* Inputs y textarea */
+.contacto input,
+.contacto textarea {
+    width: 100%;
+    padding: 15px; /* Espaciado mayor */
+    border-radius: 5px;
+    border: none;
+    font-size: 18px; /* Tamaño mayor */
+    margin-top: 5px;
+}
+
+/* Ajuste para textarea */
+.contacto textarea {
+    min-height: 120px;
+    resize: none;
+}
+
+/* Botón de enviar */
+.contacto button {
+    background: #a52422;
+    color: white;
+    font-size: 18px; /* Tamaño mayor */
+    padding: 12px 24px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.contacto button:hover {
+    background: #8c1c1a;
+}
+
+/* Centrar el botón */
+.contacto form button {
+    align-self: center;
+}
+
+
+footer {
+    background: #0a2a2a;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+}
+
+
+/* Media Query para tabletas (entre 769px y 1024px) */
+@media (max-width: 770px) and (min-width: 700px) {
+    .hero {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    /* Contenedor en columna para que el logo quede arriba y el menú debajo */
+    .nav-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    .hero .logo {
+        margin-bottom: 10px;
+    }
+
+    /* Menú: botones en fila horizontal con separación moderada */
+    nav ul {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 5px; /* Espacio entre botones */
+        padding: 0;
+        margin: 0;
+    }
+
+    nav ul li {
+        list-style: none;
+        text-align: center;
+    }
+
+    nav ul li a {
+        display: block;
+        background-color: black; /* Fondo negro */
+        color: white;            /* Letras blancas */
+        padding: 10px;
+        border-radius: 5px;
+        text-decoration: none;
+    }
+
+    /* Productos en columna */
+    .productos-grid {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .producto {
+        width: 90%;
+        max-width: 400px;
+    }
+
+    /* Sección Nosotros centrada */
+    .nosotros .contenido {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+
+    .nosotros .info {
+        text-align: justify;
+        padding: 0 20px;
+    }
+
+    /* Contacto más pequeño y centrado */
+    .contacto form {
+        width: 90%;
+        margin: auto;
+    }
+
+    .contacto button {
+        width: 100%;
+    }
+}
+
+/* Media Query para celulares (hasta 768px) */
+@media (max-width: 700px) {
+    .hero {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .nav-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    .hero .logo {
+        margin-bottom: 10px;
+    }
+
+    /* Menú: botones en fila horizontal con separación un poco menor */
+    nav ul {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 1px; /* Espacio reducido entre botones */
+        padding: 0;
+        margin: 0;
+        
+    }
+
+    nav ul li {
+        list-style: none;
+        text-align: center;
+    }
+
+    nav ul li a {
+        display: block;
+        background-color: black; /* Fondo negro */
+        color: white;            /* Letras blancas */
+        padding: 10px;
+        border-radius: 5px;
+        text-decoration: none;
+    }
+
+    /* Productos en columna */
+    .productos-grid {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .producto {
+        width: 90%;
+        max-width: 400px;
+    }
+
+    /* Sección Nosotros centrada */
+    .nosotros .contenido {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+
+    .nosotros .info {
+        text-align: justify;
+        padding: 0 20px;
+    }
+
+    /* Contacto más pequeño y centrado */
+    .contacto form {
+        width: 90%;
+        margin: auto;
+    }
+
+    .contacto button {
+        width: 100%;
+    }
+}
